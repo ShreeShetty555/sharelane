@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-13T00:06:00 IST" name="ShareLane Test Suite" finished-at="2026-04-13T00:06:33 IST" duration-ms="33708">
+    <groups>
+    </groups>
+    <test started-at="2026-04-13T00:06:00 IST" name="ShareLane Tests" finished-at="2026-04-13T00:06:33 IST" duration-ms="33708">
+      <class name="tests.ShareLaneTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:00 IST" name="setUp" finished-at="2026-04-13T00:06:02 IST" duration-ms="2727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase1_HomePage()[pri:1, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:02 IST" name="testCase1_HomePage" finished-at="2026-04-13T00:06:03 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase1_HomePage -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:03 IST" name="captureResult" finished-at="2026-04-13T00:06:03 IST" duration-ms="134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCase1_HomePage status=SUCCESS method=ShareLaneTest.testCase1_HomePage()[pri:1, instance:tests.ShareLaneTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:03 IST" name="tearDown" finished-at="2026-04-13T00:06:03 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:03 IST" name="setUp" finished-at="2026-04-13T00:06:06 IST" duration-ms="3137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase2_ZipValidation()[pri:2, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:06 IST" name="testCase2_ZipValidation" finished-at="2026-04-13T00:06:08 IST" duration-ms="2138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase2_ZipValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:08 IST" name="captureResult" finished-at="2026-04-13T00:06:09 IST" duration-ms="139" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCase2_ZipValidation status=SUCCESS method=ShareLaneTest.testCase2_ZipValidation()[pri:2, instance:tests.ShareLaneTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:09 IST" name="tearDown" finished-at="2026-04-13T00:06:09 IST" duration-ms="418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:09 IST" name="setUp" finished-at="2026-04-13T00:06:11 IST" duration-ms="2151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase3_Registration()[pri:3, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:11 IST" name="testCase3_Registration" finished-at="2026-04-13T00:06:16 IST" duration-ms="4644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase3_Registration -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:16 IST" name="captureResult" finished-at="2026-04-13T00:06:16 IST" duration-ms="112" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCase3_Registration status=SUCCESS method=ShareLaneTest.testCase3_Registration()[pri:3, instance:tests.ShareLaneTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:16 IST" name="tearDown" finished-at="2026-04-13T00:06:16 IST" duration-ms="418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:16 IST" name="setUp" finished-at="2026-04-13T00:06:18 IST" duration-ms="1866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase4_SearchInvalid()[pri:4, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:18 IST" name="testCase4_SearchInvalid" finished-at="2026-04-13T00:06:20 IST" duration-ms="2009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase4_SearchInvalid -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:20 IST" name="captureResult" finished-at="2026-04-13T00:06:20 IST" duration-ms="101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCase4_SearchInvalid status=SUCCESS method=ShareLaneTest.testCase4_SearchInvalid()[pri:4, instance:tests.ShareLaneTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:20 IST" name="tearDown" finished-at="2026-04-13T00:06:21 IST" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:21 IST" name="setUp" finished-at="2026-04-13T00:06:23 IST" duration-ms="1845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase5_AddToCart()[pri:5, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:23 IST" name="testCase5_AddToCart" finished-at="2026-04-13T00:06:26 IST" duration-ms="3862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase5_AddToCart -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:26 IST" name="captureResult" finished-at="2026-04-13T00:06:26 IST" duration-ms="116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCase5_AddToCart status=SUCCESS method=ShareLaneTest.testCase5_AddToCart()[pri:5, instance:tests.ShareLaneTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:26 IST" name="tearDown" finished-at="2026-04-13T00:06:27 IST" duration-ms="441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:27 IST" name="setUp" finished-at="2026-04-13T00:06:30 IST" duration-ms="3233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCase6_EmptySearch()[pri:6, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:30 IST" name="testCase6_EmptySearch" finished-at="2026-04-13T00:06:33 IST" duration-ms="2759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase6_EmptySearch -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:33 IST" name="captureResult" finished-at="2026-04-13T00:06:33 IST" duration-ms="135" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCase6_EmptySearch status=SUCCESS method=ShareLaneTest.testCase6_EmptySearch()[pri:6, instance:tests.ShareLaneTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ShareLaneTest@245b4bdc]" started-at="2026-04-13T00:06:33 IST" name="tearDown" finished-at="2026-04-13T00:06:33 IST" duration-ms="375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ShareLaneTest -->
+    </test> <!-- ShareLane Tests -->
+  </suite> <!-- ShareLane Test Suite -->
+</testng-results>

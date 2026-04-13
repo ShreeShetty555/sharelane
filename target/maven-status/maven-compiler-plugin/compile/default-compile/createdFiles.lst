@@ -1,0 +1,6 @@
+base\BaseTest.class
+pages\SignUpPage.class
+pages\RegisterPage.class
+utils\ScreenshotUtil.class
+pages\HomePage.class
+pages\SearchPage.class
